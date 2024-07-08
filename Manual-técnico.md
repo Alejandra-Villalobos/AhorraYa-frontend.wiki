@@ -3,6 +3,12 @@
 
 Este proyecto es una aplicación desarrollada con Spring Boot. Proporciona una API para el manejo de autorización, tiendas y ofertas de la aplicación Ahorra Ya!
 
+## Diagrama de base de datos
+![Diagrama_BD](https://github.com/Alejandra-Villalobos/AhorraYa-frontend/blob/main/DOCUMENTACION/images/Diagrama_BD.png)
+
+## Diccionario de base de datos
+![Diccionario_BD](https://github.com/Alejandra-Villalobos/AhorraYa-frontend/blob/main/DOCUMENTACION/images/Diccionario.jpg)
+
 ## Requisitos
 
 Antes de empezar, asegúrate de tener instalados los siguientes componentes:
